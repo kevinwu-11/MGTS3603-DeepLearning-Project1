@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\a2005\\\\Desktop\\\\深度学习\\\\MGTS3603_DeepLearning_Project-main\\\\MGTS3603_DeepLearning_Project-main\\\\data\\\\dataset-train-diginetica\" | Select-Object Name, @{N='Lines';E={\\(Get-Content $_.FullName | Measure-Object -Line\\).Lines}}, Length)",
+      "PowerShell(Get-Content \"C:\\\\Users\\\\a2005\\\\Desktop\\\\深度学习\\\\MGTS3603_DeepLearning_Project-main\\\\MGTS3603_DeepLearning_Project-main\\\\scripts\\\\build_purchase_sequence.py\" -Encoding UTF8 | Select-Object -Index \\(41,42,43\\) -ExpandProperty | ForEach-Object { \"[$_]\" })"
+    ]
+  }
+}
